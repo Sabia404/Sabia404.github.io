@@ -120,7 +120,7 @@
       <p class="links">
         <a href="https://github.com/Sabia404">GitHub</a>
         <a href="https://www.linkedin.com/in/sabia-ahmed-14480b344">LinkedIn</a>
-        <a href="Sabia-Ahmed-CV.pdf" data-fr="CV (PDF)">Resume (PDF, in French)</a>
+        <a href="Sabia-Ahmed-CV-EN.pdf" data-fr="CV (PDF)" data-fr-href="Sabia-Ahmed-CV-FR.pdf">Resume (PDF)</a>
       </p>
     </section>
     <footer>© 2026 Sabia Ahmed</footer>
@@ -132,6 +132,7 @@
   const root = document.documentElement, button = document.getElementById('lang');
   const texts = [...document.querySelectorAll('[data-fr]')].map(el => [el, el.textContent]);
   const labels = [...document.querySelectorAll('[data-fr-label]')].map(el => [el, el.getAttribute('aria-label')]);
+  const files = [...document.querySelectorAll('[data-fr-href]')].map(el => [el, el.getAttribute('href')]);
 
   const show = lang => {
     const fr = lang === 'fr';
@@ -139,6 +140,7 @@
     document.title = fr ? 'Portfolio de Sabia' : 'Sabia\u2019s portfolio';
     for (const [el, en] of texts) el.textContent = fr ? el.dataset.fr : en;
     for (const [el, en] of labels) el.setAttribute('aria-label', fr ? el.dataset.frLabel : en);
+    for (const [el, en] of files) el.setAttribute('href', fr ? el.dataset.frHref : en);
     button.textContent = fr ? 'English' : 'Français';
     button.lang = fr ? 'en' : 'fr';
     button.hash = fr ? 'en' : 'fr';
