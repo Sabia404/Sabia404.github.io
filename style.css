@@ -18,10 +18,14 @@ h1,h3,h4{font-size:16px;font-weight:600;line-height:1.5}
 ul{list-style:none}
 a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
 a:hover{color:var(--accent)}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 .links{display:flex;flex-wrap:wrap;gap:0 22px}
 .links a{line-height:44px}
-.lang{position:absolute;top:18px;right:max(20px,4vw);line-height:44px;z-index:1}
+.tools{position:absolute;top:18px;right:max(20px,4vw);display:flex;gap:24px;line-height:44px;z-index:1}
+#theme{display:flex;align-items:center;gap:8px;padding:0;border:0;background:none;color:inherit;font:inherit;line-height:inherit;cursor:pointer}
+#theme:hover{color:var(--accent)}
+#theme svg{width:18px;height:18px;stroke-width:1.600}
+:root[data-theme=dark] .moon,:root[data-theme=light] .sun,:root:not([data-theme]) #theme{display:none}
 
 /* Opening screen */
 .cover{min-height:100svh;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;align-items:end;padding:88px max(20px,4vw) clamp(40px,9vh,96px)}
