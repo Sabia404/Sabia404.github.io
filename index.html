@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sabia's portfolio</title>
+<meta name="description" content="Sabia Ahmed is a computer major looking for an internship. See projects, skills and contact details.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Italiana&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Two languages: the English text is in the element, and its French
+     version is in data-fr on the same element. Change both together.
+     Add #fr to the address to open the site in French.
+
+     Every class="todo" marks something to fill in.
+     Replace the text, then delete the class (or the whole element). -->
+<a class="lang" id="lang" href="#fr" lang="fr">Français</a>
+
+<header class="cover" id="top">
+  <div class="hello">
+    <h1>Sabia Ahmed</h1>
+    <p data-fr="Étudiante en informatique à Montréal, à la recherche d’un stage en développement logiciel.">Computer science student in Montréal, looking for a software development internship.</p>
+    <p data-fr="Disponible de la fin mars à mai 2027.">Available from the end of March to May 2027.</p>
+    <p class="links">
+        <a href="https://github.com/Sabia404">GitHub</a>
+        <a href="https://www.linkedin.com/in/sabia-ahmed-14480b344">LinkedIn</a>
+        <a href="mailto:sabiaahmed1234@gmail.com" data-fr="Courriel">Email</a>
+    </p>
+  </div>
+  <nav class="menu" aria-label="Main" data-fr-label="Navigation principale">
+    <a href="#about" data-fr="À propos">About</a>
+    <a href="#projects" data-fr="Projets">Projects</a>
+    <a href="#skills" data-fr="Compétences">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="split">
+  <aside>
+    <div>
+      <a class="name" href="#top">Sabia Ahmed</a>
+      <p data-fr="Étudiante en informatique">Computer science student</p>
+      <nav class="spy" aria-label="Sections">
+        <a href="#about" data-fr="À propos">About</a>
+        <a href="#projects" data-fr="Projets">Projects</a>
+        <a href="#skills" data-fr="Compétences">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="links">
+        <a href="https://github.com/Sabia404">GitHub</a>
+        <a href="https://www.linkedin.com/in/sabia-ahmed-14480b344">LinkedIn</a>
+        <a href="mailto:sabiaahmed1234@gmail.com" data-fr="Courriel">Email</a>
+    </p>
+  </aside>
+
+  <main>
+    <section id="about">
+      <h2 data-fr="À propos">About</h2>
+      <p class="lead" data-fr="Je suis en dernière année du DEC en Techniques de l’informatique au Cégep de Rosemont, à Montréal. Je cherche un premier stage en développement logiciel et je m’intéresse particulièrement au développement full stack.">I’m in the final year of my computer science technology diploma at Cégep de Rosemont in Montréal. I’m looking for a first internship in software development, and I especially like full-stack work.</p>
+      <div class="row"><h3 data-fr="Formation">Education</h3><div><p data-fr="DEC en Techniques de l’informatique, Cégep de Rosemont">DEC in Computer Science Technology (Techniques de l’informatique), Cégep de Rosemont</p><p class="kind" data-fr="Septembre 2024 à mai 2027">September 2024 to May 2027</p></div></div>
+      <div class="row"><h3 data-fr="Expérience de travail">Work experience</h3><div><p data-fr="Coach de vente chez H&amp;M à Montréal depuis mai 2024 : formation des nouveaux employés et coordination de l’équipe. Entrée comme associée au détail en avril 2023.">Sales coach at H&amp;M Montréal since May 2024, training new employees and coordinating the team. Started there as a sales associate in April 2023.</p></div></div>
+      <div class="row"><h3 data-fr="Langues">Spoken languages</h3><div><p data-fr="Français, anglais et bengali (langue maternelle)">French, English and Bengali (first language)</p></div></div>
+    </section>
+
+    <section id="projects">
+      <h2 data-fr="Projets">Projects</h2>
+      <!-- To add a project, copy one <article> and change its text and drawing.
+           To use a screenshot, put an <img> in place of the <svg>. -->
+      <article>
+        <div class="thumb"><svg viewBox="0 0 400 300" role="img" aria-label="A phone showing events, with a map pin beside it" data-fr-label="Un téléphone qui affiche des événements, à côté d’un repère de carte"><path d="M30 236q50-34 100-8M270 214q50-26 100 10"/><path class="f" d="M136 300V50q0-16 16-16h96q16 0 16 16v250"/><path d="M184 48h32M154 72h52M154 88h20M182 88h20M210 88h20M154 178h64M154 192h40"/><rect x="154" y="104" width="92" height="60" rx="6"/><path d="M192 146v-26l20-4v26"/><circle cx="186" cy="146" r="6"/><circle cx="206" cy="142" r="6"/><rect x="154" y="210" width="92" height="60" rx="6"/><path d="M184 228h30v16q0 12-12 12h-6q-12 0-12-12zM214 232q11 0 9 8t-11 7"/><path class="a" d="M308 200q-36-46-36-76a36 36 0 0172 0q0 30-36 76z"/><circle class="f" cx="308" cy="124" r="12"/></svg></div>
+        <div>
+          <h3>SpotMTL</h3>
+          <p class="kind" data-fr="Équipe de quatre, projet de cours">Team of four, course project</p>
+          <p data-fr="Une application Android qui répond à la question « Qu’est-ce qu’on fait aujourd’hui? » avec les événements publiés par des commerces montréalais. Elle s’accompagne d’une API REST conçue par la même équipe.">An Android app that answers “What are we doing today?” with events posted by Montréal businesses, backed by a REST API the same team built.</p>
+          <h4 data-fr="Ce que j’ai réalisé">What I built</h4>
+          <p data-fr="Dans l’application, les écrans de détail d’un événement, des événements sauvegardés et d’inscription, la sauvegarde hors ligne et la connexion au serveur. Dans l’API, les signalements, les droits d’accès des commerces et des tests de bout en bout. J’étais aussi Scrum Master de l’équipe de l’API.">In the app, the event details, saved events and sign-up screens, offline saving, and the connection to the server. In the API, the reports feature, access rules for businesses, and end-to-end tests. I was also the API team’s Scrum Master.</p>
+          <ul class="pills"><li>Kotlin</li><li>coroutines</li><li>SQLite</li><li>Python</li><li>FastAPI</li><li>MariaDB</li><li>pytest</li></ul>
+          <p class="kind" data-fr="Code privé">Private code</p>
+        </div>
+      </article>
+      <article>
+        <div class="thumb"><svg viewBox="0 0 400 300" role="img" aria-label="A car beside a phone scanning its QR code" data-fr-label="Une voiture à côté d’un téléphone qui lit son code QR"><path d="M16 238h368"/><path class="f" d="M34 226v-28q0-13 17-17l46-8 34-34q8-8 19-8h58q12 0 21 8l36 34 24 6q15 4 15 18v29z"/><path d="M122 172l26-25q4-4 11-4h22v29zM192 143h18q8 0 13 5l26 24h-57zM196 190h18M34 200h16M292 200h12"/><circle class="f" cx="92" cy="228" r="22"/><circle cx="92" cy="228" r="8"/><circle class="f" cx="246" cy="228" r="22"/><circle cx="246" cy="228" r="8"/><rect class="f" x="292" y="46" width="78" height="128" rx="10"/><path class="a" d="M310 72h6v6h-6zM316 72h6v6h-6zM322 72h6v6h-6zM334 72h6v6h-6zM340 72h6v6h-6zM346 72h6v6h-6zM310 78h6v6h-6zM322 78h6v6h-6zM334 78h6v6h-6zM346 78h6v6h-6zM310 84h6v6h-6zM316 84h6v6h-6zM322 84h6v6h-6zM334 84h6v6h-6zM340 84h6v6h-6zM346 84h6v6h-6zM328 90h6v6h-6zM310 96h6v6h-6zM316 96h6v6h-6zM322 96h6v6h-6zM334 96h6v6h-6zM346 96h6v6h-6zM310 102h6v6h-6zM322 102h6v6h-6zM340 102h6v6h-6zM346 102h6v6h-6zM310 108h6v6h-6zM316 108h6v6h-6zM322 108h6v6h-6zM334 108h6v6h-6zM340 108h6v6h-6z"/><path d="M304 93h54M310 132h42M310 146h26"/></svg></div>
+        <div>
+          <h3>Phineas</h3>
+          <p class="kind" data-fr="Projet de cours en équipe">Team course project</p>
+          <p data-fr="Une application Web interne pour les concessions automobiles. Elle suit chaque véhicule de son arrivée à sa vente et isole les données de chaque concession.">An internal web app for car dealerships. It follows each vehicle from arrival to sale, and keeps every dealership’s data separate.</p>
+          <h4 data-fr="Ce que j’ai réalisé">What I built</h4>
+          <p data-fr="Les fiches clients, les dossiers de vente, les documents des véhicules avec accès selon le rôle, les tableaux de bord par rôle, le lecteur de codes QR et les mises à jour en direct pour les mécaniciens.">Client records, sales files, vehicle documents with access by role, dashboards for each role, the QR code scanner, and live updates for mechanics.</p>
+          <ul class="pills"><li>C#</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>SQL Server</li><li>SignalR</li><li>React</li><li>TypeScript</li></ul>
+          <p class="kind" data-fr="Code privé">Private code</p>
+        </div>
+      </article>
+      <article>
+        <div class="thumb"><svg viewBox="0 0 400 300" role="img" aria-label="An open fridge with food on its shelves" data-fr-label="Un réfrigérateur ouvert avec des aliments sur les tablettes"><path d="M60 268h290"/><rect class="f" x="112" y="32" width="136" height="236" rx="12"/><path class="f" d="M248 36l80 22v204l-80-6z"/><path d="M112 108h136M112 178h136M260 118l56 14M260 188l56 8M340 0"/><path d="M130 108V76h8V64h12v12h8v32M282 124v-26h14v29"/><path d="M132 178l52-28v28z"/><rect x="200" y="152" width="30" height="26" rx="4"/><circle cx="142" cy="250" r="18"/><path d="M176 262l40-40 10 10-38 36"/><circle class="a" cx="190" cy="92" r="16"/><circle class="a" cx="222" cy="95" r="13"/><path d="M190 76q2-8 8-9M222 82q2-6 7-7"/></svg></div>
+        <div>
+          <h3>FrigoChef</h3>
+          <p class="kind" data-fr="Équipe de trois, projet de cours">Team of three, course project</p>
+          <p data-fr="Une application Android qui suggère quoi cuisiner avec les ingrédients qu’on a déjà. Elle attribue à 30 recettes un score de compatibilité avec le contenu de la cuisine.">An Android app that suggests what to cook from the ingredients you already have. It scores 30 recipes by how well they match your kitchen.</p>
+          <h4 data-fr="Ce que j’ai réalisé">What I built</h4>
+          <p data-fr="L’écran d’accueil : la recherche de recettes, les filtres combinables et la grille de recettes, avec des tests unitaires et un test de bout en bout de la recherche.">The home screen: recipe search, combinable filters and the recipe grid, with unit tests and an end-to-end search test.</p>
+          <ul class="pills"><li>Kotlin</li><li>SQLite</li><li>Material Components</li><li>JUnit</li><li>Mockito</li><li>Espresso</li></ul>
+          <p><a href="https://github.com/Sabia404/frigochef" data-fr="FrigoChef sur GitHub">FrigoChef on GitHub</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2 data-fr="Compétences">Skills</h2>
+      <div class="row"><h3 data-fr="Langages de programmation">Programming languages</h3><ul class="pills"><li>Java</li><li>Kotlin</li><li>Python</li><li>C#</li><li>JavaScript</li><li>TypeScript</li><li>PHP</li><li>SQL</li><li>HTML</li><li>CSS</li></ul></div>
+      <div class="row"><h3 data-fr="Cadriciels">Frameworks</h3><ul class="pills"><li>Spring Boot</li><li>Angular</li><li>Node.js</li><li>React</li><li>Android</li><li>FastAPI</li><li>ASP.NET Core</li><li>Bootstrap</li><li>jQuery</li></ul></div>
+      <div class="row"><h3 data-fr="Bases de données et outils">Databases and tools</h3><ul class="pills"><li>MySQL</li><li>MariaDB</li><li>SQLite</li><li>SQL Server</li><li>Git</li><li>GitLab</li><li>Postman</li><li>Figma</li><li>Balsamiq</li><li>Visual Paradigm</li><li>Linux</li></ul></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="lead" data-fr="Un stage à proposer? Écrivez-moi.">Have an internship in mind? Write to me.</p>
+      <p class="mail"><a href="mailto:sabiaahmed1234@gmail.com">sabiaahmed1234@gmail.com</a></p>
+      <p class="links">
+        <a href="https://github.com/Sabia404">GitHub</a>
+        <a href="https://www.linkedin.com/in/sabia-ahmed-14480b344">LinkedIn</a>
+      </p>
+    </section>
+    <footer>© 2026 Sabia Ahmed</footer>
+  </main>
+</div>
+
+<script>
+{
+  const root = document.documentElement, button = document.getElementById('lang');
+  const texts = [...document.querySelectorAll('[data-fr]')].map(el => [el, el.textContent]);
+  const labels = [...document.querySelectorAll('[data-fr-label]')].map(el => [el, el.getAttribute('aria-label')]);
+
+  const show = lang => {
+    const fr = lang === 'fr';
+    root.lang = lang;
+    document.title = fr ? 'Portfolio de Sabia' : 'Sabia\u2019s portfolio';
+    for (const [el, en] of texts) el.textContent = fr ? el.dataset.fr : en;
+    for (const [el, en] of labels) el.setAttribute('aria-label', fr ? el.dataset.frLabel : en);
+    button.textContent = fr ? 'English' : 'Français';
+    button.lang = fr ? 'en' : 'fr';
+    button.hash = fr ? 'en' : 'fr';
+    try { localStorage.setItem('lang', lang); } catch {}
+  };
+  const fromHash = () => { const h = location.hash.slice(1); return h === 'fr' || h === 'en' ? h : ''; };
+
+  button.addEventListener('click', e => {
+    e.preventDefault();
+    const next = root.lang === 'fr' ? 'en' : 'fr';
+    show(next);
+    try { history.replaceState(null, '', '#' + next); } catch {}
+  });
+  addEventListener('hashchange', () => { if (fromHash()) show(fromHash()); });
+
+  let saved = '';
+  try { saved = localStorage.getItem('lang'); } catch {}
+  if ((fromHash() || saved) === 'fr') show('fr');
+}
+</script>
+<script>
+/* Marks the section being read in the left column. */
+{
+  const links = [...document.querySelectorAll('.spy a')];
+  const reading = new IntersectionObserver(seen => {
+    for (const s of seen) if (s.isIntersecting) for (const a of links) {
+      if (a.hash === '#' + s.target.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    }
+  }, { rootMargin: '-30% 0px -65% 0px' });
+  document.querySelectorAll('main section').forEach(s => reading.observe(s));
+}
+</script>
+</body>
+</html>
